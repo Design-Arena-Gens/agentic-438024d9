@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #e6f2ff;
+  background: radial-gradient(1200px 800px at 80% -10%, #0b1b2a 30%, #050a12 60%, #03060b 100%), linear-gradient(180deg, #06111d 0%, #03060b 100%);
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.card {
+  margin: 8vh auto 0;
+  width: min(92vw, 880px);
+  padding: 40px 28px;
+  background: rgba(9, 20, 35, 0.6);
+  border: 1px solid rgba(53, 137, 255, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35), inset 0 0 0 1px rgba(255,255,255,0.02);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  width: 128px;
+  height: 128px;
+  display: block;
+  margin: 0 auto 18px;
+  filter: drop-shadow(0 12px 24px rgba(0, 153, 255, 0.25));
+}
+
+.brand {
+  margin: 0 0 6px 0;
+  font-size: clamp(36px, 6.5vw, 64px);
+  letter-spacing: 0.3px;
+  background: linear-gradient(90deg, #86e1ff 0%, #48c9a9 40%, #2ec27e 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tag {
+  margin: 0 0 20px 0;
+  font-size: clamp(14px, 2.3vw, 18px);
+  color: #9db9d1;
+}
+
+.cta {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #08121e;
+  background: linear-gradient(180deg, #63e6be 0%, #28c498 100%);
+  box-shadow: 0 10px 24px rgba(40, 196, 152, 0.35);
+  font-weight: 700;
+}
+
+.cta:hover { filter: brightness(1.05); }
+
+.foot {
+  opacity: 0.7;
+  font-size: 12px;
+  text-align: center;
+  padding: 24px;
+}
